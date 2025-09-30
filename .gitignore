@@ -1,0 +1,8 @@
+# node modules
+node_modules/
+
+# build 
+.next/
+
+#  dotenv file
+.env.local
